@@ -14,3 +14,8 @@ A simple coding program with a graphical interface.
 [Archived Link] (https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
+## [Red Reference](https://www.red-by-example.org/)
+[Archived Link](https://web.archive.org/web/20250804120632/https://www.red-by-example.org/)
+
+An online reference for the Red coding language.
